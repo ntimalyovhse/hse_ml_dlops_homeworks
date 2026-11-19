@@ -11,3 +11,33 @@
 ## Настройки для получения данных
 Данные расположены в бакете S3-хранилища. Функция их получения появится в репозитории позднее.  
 Функция предусматривает обработку ошибок и обращение к локальной копии файла как механизм fallback (если таковая имеется)
+
+## Запуск
+
+### Требования
+- Docker Desktop (Windows/macOS) или Docker Engine + compose plugin (Linux).
+- На Windows — включённый WSL 2 и интеграция с Docker Desktop.
+- Доступ к S3-бакету с ключами `AWS_ACCESS_KEY_ID` / `AWS_SECRET_ACCESS_KEY`.
+
+### Настройка переменных окружения
+Скопируйте шаблон и заполните реальными значениями:
+
+```bash
+cp .env.example .env
+```
+
+.env содержит:  
+S3_BUCKET=mlops26-course-bucket
+S3_KEY=prepared/train.csv
+S3_ENDPOINT=https://storage.yandexcloud.net
+S3_REGION=ru-central1
+AWS_ACCESS_KEY_ID=your_key_id_here
+AWS_SECRET_ACCESS_KEY=your_secret_here
+MODEL_PATH=/app/models/model.pkl
+
+### Запуск обучения в Docker
+
+```bash
+cd docker
+docker compose run --rm train
+```
