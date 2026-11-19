@@ -26,14 +26,14 @@
 cp .env.example .env
 ```
 
-.env содержит:  
-S3_BUCKET=mlops26-course-bucket
-S3_KEY=prepared/train.csv
-S3_ENDPOINT=https://storage.yandexcloud.net
-S3_REGION=ru-central1
-AWS_ACCESS_KEY_ID=your_key_id_here
-AWS_SECRET_ACCESS_KEY=your_secret_here
-MODEL_PATH=/app/models/model.pkl
+.env содержит:   
+S3_BUCKET=mlops26-course-bucket  
+S3_KEY=prepared/train.csv  
+S3_ENDPOINT=https://storage.yandexcloud.net  
+S3_REGION=ru-central1  
+AWS_ACCESS_KEY_ID=your_key_id_here  
+AWS_SECRET_ACCESS_KEY=your_secret_here  
+MODEL_PATH=/app/models/model.pkl  
 
 ### Запуск обучения в Docker
 
