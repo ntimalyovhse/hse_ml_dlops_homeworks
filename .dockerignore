@@ -1,0 +1,10 @@
+# ./.dockerignore
+.env
+models/
+data/
+notebooks/
+*.ipynb
+.git/
+__pycache__/
+docker/
+!docker/requirements.txt
