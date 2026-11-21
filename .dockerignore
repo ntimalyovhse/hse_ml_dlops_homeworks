@@ -6,5 +6,7 @@ notebooks/
 *.ipynb
 .git/
 __pycache__/
-docker/
-!docker/requirements.txt
+docker/compose.yaml
+docker/Dockerfile
+docker/Dockerfile.api
+docker/.dockerignore

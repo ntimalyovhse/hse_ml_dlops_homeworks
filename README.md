@@ -41,3 +41,23 @@ MODEL_PATH=/app/models/model.pkl
 cd docker
 docker compose run --rm train
 ```
+
+### Запуск сервиса Docker-API
+
+Доступен также запуск двух контейнеров с возможностью сделать предсказание через /post. Для этого:  
+1. Запускаем контейнеры
+```bash
+cd docker
+docker compose up --build
+```
+
+2. Отправляем тестовый запрос:
+```bash
+curl -X POST http://localhost:8000/predict \
+  -H 'Content-Type: application/json' \
+  -d '{"latitude":51.51,"longitude":-0.13,"accommodates":2,
+       "bathrooms":1,"bedrooms":1,"beds":1,"minimum_nights":1,
+       "neighbourhood_cleansed":"Westminster",
+       "property_type":"Entire rental unit","room_type":"Entire home/apt"}'
+# {"price":279.219,"version_of_model":"airbnb-catboost-v1"}
+```
