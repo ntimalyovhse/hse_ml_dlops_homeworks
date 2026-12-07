@@ -1,0 +1,11 @@
+catboost==1.2.10
+fastapi==0.136.1
+httpx==0.28.1
+httpx2==2.16.2
+numpy==2.4.6
+pandas==2.3.3
+pandas-flavor==0.8.1
+pydantic==2.14.4
+pydantic_core==2.50.5
+pytest==9.2.0
+scikit-learn==1.6.1

@@ -50,7 +50,7 @@ docker compose run --rm train
 cd docker
 docker compose up --build
 ```
-
+ 
 2. Отправляем тестовый запрос:
 ```bash
 curl -X POST http://localhost:8000/predict \
