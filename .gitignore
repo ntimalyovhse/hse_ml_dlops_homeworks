@@ -221,7 +221,6 @@ __marimo__/
 
 .env
 models/
-data/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
